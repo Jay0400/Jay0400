@@ -6,7 +6,7 @@
 
 I'm Jay, from Nainital and now based in Hyderabad. I'm a Software Engineer (AI/LLM) with **3 years of software engineering experience**, including **1.5+ years** shipping production Generative AI, multi-agent systems, forward-deployed ERP and data pipelines, and AI Security & Governance.
 
-I like the unglamorous half of AI: turning an LLM prototype into a system that is evaluated, secured, audited and still fast. Outside work I'm building **Regulars**, a restaurant app for India that trusts where people spend, not what they rate. Off the keyboard you'll find me playing football, in a Valorant lobby, singing, or with a guitar.
+I like the unglamorous half of AI: turning an LLM prototype into a system that is evaluated, secured, audited and still fast. Outside work I'm building **Regulars**, a restaurant app for India that trusts where people spend, not what they rate. Off the keyboard you'll find me playing football, in a Valorant lobby or singing with a guitar.
 
 &nbsp;
 
