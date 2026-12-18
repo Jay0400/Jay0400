@@ -31,6 +31,7 @@ Star ratings are noisy. Regulars builds a **repeat-spend taste graph**: where pe
 | 🛰️&nbsp;[**f4&#8209;sentinel**](https://github.com/Jay0400/f4-sentinel) | LLM evaluation and OWASP LLM Top 10 red-teaming harness with CI regression gates and NIST AI RMF evidence packs. | 🌱 Early stage |
 | ⚖️&nbsp;[**claimsense&#8209;crewai**](https://github.com/Jay0400/claimsense-crewai) | Four-agent CrewAI claims adjudication with typed Pydantic schemas, audit logs and confidence-gated human review. | 🌱 Early stage |
 | 🕸️&nbsp;[**SKGG**](https://github.com/Jay0400/SKGG) | Turns IT service tickets into a semantic knowledge graph with a FastAPI + React diagnostic assistant. | ✅ Working prototype |
+| 🎧&nbsp;[**spotify&#8209;daily&#8209;finds**](https://github.com/Jay0400/spotify-daily-finds) | A daily Spotify playlist of fresh, under-the-radar songs ranked by an LLM, plus nightly genre sorting. Runs free on GitHub Actions. | ✅ Working · v0.2.0 |
 
 &nbsp;
 
