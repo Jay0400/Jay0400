@@ -1,86 +1,64 @@
-<div align="center">
+![Jay Karki: AI Engineer building agentic AI, hybrid RAG and AI security. Founder of Regulars.](./assets/header.svg)
 
-# Hi, I'm Jay Karki
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jay_Karki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-karki-67259116b/) &nbsp; [![Email](https://img.shields.io/badge/Email-jaykarki004%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaykarki004@gmail.com) &nbsp; [![GitHub followers](https://img.shields.io/github/followers/Jay0400?logo=github&style=for-the-badge&color=0E7490)](https://github.com/Jay0400) &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=Jay0400&style=for-the-badge&color=9333EA&label=PROFILE+VIEWS)
 
-**AI Engineer — Generative AI, Agentic Systems, Hybrid RAG & AI Security**  
-*Founder building **Regulars** · Hyderabad, India (Open to Bengaluru & Remote)*
+# 👋 &nbsp;Hi there
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jay_Karki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-karki-67259116b/)
-[![Email](https://img.shields.io/badge/Email-jaykarki004%40gmail.com-1F2937?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaykarki004@gmail.com)
+I'm Jay, a Software Engineer (AI/LLM) in Hyderabad with **3 years of software engineering experience**, including **1.5+ years** shipping production Generative AI, multi-agent systems, forward-deployed ERP and data pipelines, and AI Security & Governance.
 
-</div>
+I like the unglamorous half of AI: turning an LLM prototype into a system that is evaluated, secured, audited and still fast. Outside work I'm building **Regulars**, a restaurant app for India that trusts where people spend, not what they rate.
 
----
+&nbsp;
 
-### About Me
-Software Engineer (AI/LLM) with **3 years of software engineering experience** (**1.5+ years** shipping production Generative AI, multi-agent systems, forward-deployed ERP/data pipelines, and AI Security & Governance). I focus on turning LLM prototypes into reliable, evaluated, security-hardened enterprise systems.
+## 🍽️ &nbsp;Founder project: Regulars
 
----
+![Regulars: UPI screenshot, LLM parser, venue match, taste graph, your picks](./assets/regulars.svg)
 
-### Founder Project (In Private Pilot)
+Star ratings are noisy. Regulars builds a **repeat-spend taste graph**: where people with your taste actually spend money and keep going back.
 
-**`Regulars`** — *AI-Powered Restaurant Discovery & Spend-Verified Taste Graph (India)*
-- Replaces noisy star ratings with a repeat-spend taste graph: *"where people with your taste actually spend money and keep going back."*
-- **Multimodal LLM Parsing:** Extracts `{merchant, amount, date}` from UPI screenshots and statements while discarding non-food lines on-device (DPDP-ready privacy by design).
-- **Entity Resolution & Ranking:** Fuzzy-matches messy UPI strings (`PAYTMQR28100...`) to real venues via Google Places API + human confirmation loop, powering a `PostgreSQL + pgvector` similarity engine with explainable *"why this"* picks and an anti-filter-bubble *"stretch pick"* slot.
+- **Multimodal LLM parsing:** reads `{merchant, amount, date}` from UPI screenshots and statements, dropping non-food lines on-device (DPDP-ready privacy by design).
+- **Entity resolution:** fuzzy-matches messy UPI strings like `PAYTMQR28100...` to real venues with the Google Places API and a human confirmation loop.
+- **Ranking:** a `PostgreSQL + pgvector` similarity engine with an explainable *"why this"* pick and an anti-filter-bubble *"stretch pick"* slot.
 
----
+&nbsp;
 
-### Flagship Open-Source Engineering Builds
+## 🚀 &nbsp;What I'm building
 
-<div align="center">
+| Project | What it does | Status |
+| --- | --- | --- |
+| 🧠&nbsp;**enterprise&#8209;ai&#8209;brain** | Multi-tenant RBAC hybrid RAG (BM25 + vector, RRF) with a Microsoft Presidio PII gateway and immutable audit logs. | 🔒 Private for now |
+| 🛰️&nbsp;[**f4&#8209;sentinel**](https://github.com/Jay0400/f4-sentinel) | LLM evaluation and OWASP LLM Top 10 red-teaming harness with CI regression gates and NIST AI RMF evidence packs. | 🌱 Early stage |
+| ⚖️&nbsp;[**claimsense&#8209;crewai**](https://github.com/Jay0400/claimsense-crewai) | Four-agent CrewAI claims adjudication with typed Pydantic schemas, audit logs and confidence-gated human review. | 🌱 Early stage |
+| 🕸️&nbsp;[**SKGG**](https://github.com/Jay0400/SKGG) | Turns IT service tickets into a semantic knowledge graph with a FastAPI + React diagnostic assistant. | ✅ Working prototype |
 
-<a href="https://github.com/Jay0400/enterprise-ai-brain">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jay0400&repo=enterprise-ai-brain&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff" alt="enterprise-ai-brain" />
-</a>
-<a href="https://github.com/Jay0400/f4-sentinel">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jay0400&repo=f4-sentinel&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff" alt="f4-sentinel" />
-</a>
-<a href="https://github.com/Jay0400/claimsense-crewai">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jay0400&repo=claimsense-crewai&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff" alt="claimsense-crewai" />
-</a>
+&nbsp;
 
-</div>
+## 💼 &nbsp;Selected production work
 
----
+- **EU PPWR Compliance Platform:** solo-architected and forward-deployed a 10-module platform for EU Regulation 2025/40, with a sub-2s 6-pillar rules engine, Claude Sonnet schema mapping for SAP S/4HANA (IDoc) and Oracle NetSuite (REST) across thousands of SKUs, and automated DocuSign Annex VII/VIII dossiers.
+- **Enterprise AI Gateway Security & Governance:** input/output PII guardrails (Microsoft Presidio + custom regex), prompt-injection defences, container and Helm supply-chain audits (Trivy, Syft, cosign) and v1 STRIDE threat models.
+- **Multi-Agent Lease Document Extraction:** a supervisor/sub-agent pipeline with **90%+ accuracy across 100+ document types**, passing an **85% UK lease benchmark**, with selective-page Vision LLM fallback.
+- **Semantic Search & Knowledge Engine:** HDBSCAN IT-ticket clustering (**97.6% cluster coverage**) refreshing ChromaDB every 15 minutes, and FAISS semantic search ingestion scaled **5x** over 2+ years of Salesforce cases.
 
-### Selected Production Impact
-- **EU PPWR Compliance Platform:** Solo-architected and forward-deployed a 10-module enterprise platform (EU Regulation 2025/40) with a sub-2s 6-pillar rules engine, Claude Sonnet ERP schema/column mapping for SAP S/4HANA (IDoc) & Oracle NetSuite (REST) across thousands of SKUs, and automated DocuSign Annex VII/VIII dossiers.
-- **Enterprise AI Gateway Security & Governance:** Built input/output PII guardrails (Microsoft Presidio + custom regex), prompt-injection defenses, container/Helm supply-chain audits (Trivy, Syft, cosign), and v1 STRIDE threat models.
-- **Multi-Agent Lease Document Extraction:** Built a supervisor/sub-agent extraction pipeline achieving **90%+ accuracy across 100+ document types**, passing an **85% UK lease benchmark**, with selective-page Vision LLM fallback.
-- **Semantic Search & Knowledge Engine:** Built HDBSCAN IT-ticket clustering (**97.6% cluster coverage**) refreshing ChromaDB every 15 minutes, and scaled FAISS semantic search ingestion **5x** over 2+ years of Salesforce cases.
+&nbsp;
 
----
+## 🧰 &nbsp;My toolbox
 
-### Core Stack
+[![My toolbox](https://skillicons.dev/icons?i=python,cpp,ts,fastapi,postgres,redis,docker,kubernetes,githubactions,linux,git,react&perline=12)](https://skillicons.dev)
 
-**Languages & Backend**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF4F00?style=for-the-badge&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111827?style=for-the-badge&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Microsoft Presidio](https://img.shields.io/badge/Microsoft_Presidio-0078D4?style=for-the-badge&logoColor=white)
+![OWASP LLM Top 10](https://img.shields.io/badge/OWASP_LLM_Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white)
 
-**GenAI, Agents & Retrieval**  
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF4F00?style=flat-square&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+&nbsp;
 
-**AI Security, Eval & Infra**  
-![OWASP LLM Top 10](https://img.shields.io/badge/OWASP_LLM_Top_10-000000?style=flat-square&logo=owasp&logoColor=white)
-![Microsoft Presidio](https://img.shields.io/badge/Microsoft_Presidio-0078D4?style=flat-square&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+## 📊 &nbsp;Stats
 
----
+![GitHub Streak](https://streak-stats.demolab.com/?user=Jay0400&theme=dark&background=0a0d18&border=27272a&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=a1a1aa&dates=71717a&currStreakNum=f4f4f5&sideNums=f4f4f5&stroke=27272a)
 
-### Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jay0400&theme=github-compact&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" />
-</div>
+Open to AI Engineer roles · Bengaluru · Remote · [LinkedIn](https://www.linkedin.com/in/jay-karki-67259116b/)
