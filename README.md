@@ -27,7 +27,7 @@ Star ratings are noisy. Regulars builds a **repeat-spend taste graph**: where pe
 | Project | What it does | Status |
 | --- | --- | --- |
 | 🍽️&nbsp;**Regulars** | Spend-verified restaurant discovery for India: an LLM UPI parser, Google Places entity resolution and a PostgreSQL + pgvector taste graph. | 🔒 Private pilot |
-| 🧠&nbsp;**enterprise&#8209;ai&#8209;brain** | Multi-tenant RBAC hybrid RAG (BM25 + vector, RRF) with a Microsoft Presidio PII gateway and immutable audit logs. | 🚧 In progress · private |
+| 🧠&nbsp;[**enterprise&#8209;ai&#8209;brain**](https://github.com/Jay0400/enterprise-ai-brain) | Multi-tenant RBAC hybrid RAG (BM25 + vector, RRF) with a Microsoft Presidio PII gateway and immutable audit logs. | 🚧 In progress |
 | 🛰️&nbsp;[**f4&#8209;sentinel**](https://github.com/Jay0400/f4-sentinel) | LLM evaluation and OWASP LLM Top 10 red-teaming harness with CI regression gates and NIST AI RMF evidence packs. | 🌱 Early stage |
 | ⚖️&nbsp;[**claimsense&#8209;crewai**](https://github.com/Jay0400/claimsense-crewai) | Four-agent CrewAI claims adjudication with typed Pydantic schemas, audit logs and confidence-gated human review. | 🌱 Early stage |
 | 🕸️&nbsp;[**SKGG**](https://github.com/Jay0400/SKGG) | Turns IT service tickets into a semantic knowledge graph with a FastAPI + React diagnostic assistant. | ✅ Working prototype |
