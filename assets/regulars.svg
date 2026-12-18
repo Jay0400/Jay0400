@@ -32,9 +32,9 @@
     <circle cx="860" cy="230" r="140" fill="#fecdd3" fill-opacity=".6" filter="url(#glow)"/>
 
     <text class="sans" x="40" y="58" font-size="34" font-weight="800" fill="#431407">Regulars</text>
-    <rect x="200" y="34" width="118" height="28" rx="14" fill="#ffffff" fill-opacity=".55" stroke="#c2410c" stroke-opacity=".7"/>
+    <rect x="200" y="34" width="132" height="28" rx="14" fill="#ffffff" fill-opacity=".55" stroke="#c2410c" stroke-opacity=".7"/>
     <circle class="live" cx="216" cy="48" r="4" fill="#ea580c"/>
-    <text class="mono" x="228" y="53" font-size="12" font-weight="700" fill="#9a3412">PRIVATE PILOT</text>
+    <text class="mono" x="228" y="53" font-size="12" font-weight="700" fill="#9a3412">IN DEVELOPMENT</text>
     <text class="sans" x="40" y="90" font-size="16" fill="#7c2d12">Where people with your taste actually spend money, and keep going back.</text>
 
     <g class="sans" font-size="15" font-weight="700" fill="#431407" text-anchor="middle">

@@ -1,4 +1,4 @@
-![Jay Karki: AI Engineer building agentic AI, hybrid RAG and AI security. Founder of Regulars.](./assets/header.svg)
+![Jay Karki: AI Engineer building agentic AI, hybrid RAG and AI security. Building Regulars.](./assets/header.svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jay_Karki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-karki-67259116b/) &nbsp; [![Email](https://img.shields.io/badge/Email-jaykarki004%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaykarki004@gmail.com) &nbsp; [![GitHub followers](https://img.shields.io/github/followers/Jay0400?logo=github&style=for-the-badge&color=0E7490)](https://github.com/Jay0400) &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=Jay0400&style=for-the-badge&color=9333EA&label=PROFILE+VIEWS)
 
@@ -10,7 +10,7 @@ I like the unglamorous half of AI: turning an LLM prototype into a system that i
 
 &nbsp;
 
-## 🍽️ &nbsp;Founder project: Regulars
+## 🍽️ &nbsp;Side project: Regulars
 
 ![Regulars: UPI screenshot, LLM parser, venue match, taste graph, your picks](./assets/regulars.svg)
 
@@ -26,7 +26,7 @@ Star ratings are noisy. Regulars builds a **repeat-spend taste graph**: where pe
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| 🍽️&nbsp;**Regulars** | Spend-verified restaurant discovery for India: an LLM UPI parser, Google Places entity resolution and a PostgreSQL + pgvector taste graph. | 🔒 Private pilot |
+| 🍽️&nbsp;**Regulars** | Spend-verified restaurant discovery for India: an LLM UPI parser, Google Places entity resolution and a PostgreSQL + pgvector taste graph. | 🔒 In development |
 | 🧠&nbsp;[**enterprise&#8209;ai&#8209;brain**](https://github.com/Jay0400/enterprise-ai-brain) | Multi-tenant RBAC hybrid RAG (BM25 + vector, RRF) with a Microsoft Presidio PII gateway and immutable audit logs. | 🚧 In progress |
 | 🛡️&nbsp;[**tr&#8209;guardrails**](https://github.com/Jay0400/tr-guardrails) | AI security gateway for agents working on a trade repository: every tool call checked against policy, human approvals and a hash-chained audit trail, with model calls routed through Bifrost. | 🚧 In progress |
 | 🛰️&nbsp;[**f4&#8209;sentinel**](https://github.com/Jay0400/f4-sentinel) | LLM evaluation and OWASP LLM Top 10 red-teaming harness with CI regression gates and NIST AI RMF evidence packs. | 🌱 Early stage |
