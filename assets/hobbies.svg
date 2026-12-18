@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title">
+  <title id="title">Off the keyboard: football, Valorant, singing and guitar.</title>
+  <defs>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="45"/></filter>
+    <linearGradient id="edge" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#22c55e" stop-opacity=".45"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#ff4655" stop-opacity=".45"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="960" height="230" rx="22"/></clipPath>
+    <clipPath id="ballClip"><circle cx="142" cy="126" r="19.3"/></clipPath>
+    <linearGradient id="wood" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .ball { animation: bounce 1.2s cubic-bezier(.5, 0, .5, 1) infinite alternate; }
+    .shadow { animation: squash 1.2s cubic-bezier(.5, 0, .5, 1) infinite alternate; transform-box: fill-box; transform-origin: center; }
+    .spin { animation: spin 2.4s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .aim { animation: aim 3s ease-in-out infinite; }
+    .hit { animation: hit 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .wave { animation: wave 1.8s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
+    .w2 { animation-delay: .6s; } .w3 { animation-delay: 1.2s; }
+    .string { animation: twang .18s ease-in-out infinite alternate; }
+    .st2 { animation-duration: .22s; } .st3 { animation-duration: .15s; } .st4 { animation-duration: .25s; } .st5 { animation-duration: .2s; }
+    .note { animation: float 3s ease-out infinite; opacity: 0; }
+    .nt2 { animation-delay: 1s; } .nt3 { animation-delay: 2s; }
+    .eq { animation: eq .9s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: bottom; }
+    .e2 { animation-delay: .2s; } .e3 { animation-delay: .4s; } .e4 { animation-delay: .1s; } .e5 { animation-delay: .3s; }
+    @keyframes bounce { from { transform: translateY(-26px); } to { transform: translateY(0); } }
+    @keyframes squash { from { transform: scaleX(.55); opacity: .25; } to { transform: scaleX(1); opacity: .6; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes aim { 0%, 100% { transform: translate(-14px, 8px); } 45%, 60% { transform: translate(0, 0); } }
+    @keyframes hit { 0%, 44% { opacity: 0; transform: scale(.4); } 50% { opacity: 1; transform: scale(1.2); } 62%, 100% { opacity: 0; transform: scale(1.6); } }
+    @keyframes wave { 0% { opacity: .9; transform: scale(.7); } 100% { opacity: 0; transform: scale(1.5); } }
+    @keyframes twang { from { transform: translateY(-1.2px); } to { transform: translateY(1.2px); } }
+    @keyframes float { 0% { opacity: 0; transform: translate(0, 10px); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(14px, -34px); } }
+    @keyframes eq { from { transform: scaleY(.3); } to { transform: scaleY(1); } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="960" height="230" fill="#0b0e14"/>
+    <circle cx="140" cy="200" r="130" fill="#16a34a" fill-opacity=".22" filter="url(#glow)"/>
+    <circle cx="820" cy="40" r="130" fill="#ff4655" fill-opacity=".2" filter="url(#glow)"/>
+
+    <text class="sans" x="40" y="46" font-size="22" font-weight="800" fill="#f4f4f5">Off the keyboard</text>
+    <text class="mono" x="236" y="46" font-size="13" fill="#71717a">// when the terminal is closed</text>
+
+    <!-- tiles -->
+    <g fill="#13161f" stroke="#27272a" stroke-width="1.5">
+      <rect x="40" y="66" width="205" height="140" rx="16"/>
+      <rect x="265" y="66" width="205" height="140" rx="16"/>
+      <rect x="490" y="66" width="205" height="140" rx="16"/>
+      <rect x="715" y="66" width="205" height="140" rx="16"/>
+    </g>
+
+    <!-- football -->
+    <ellipse class="shadow" cx="142" cy="152" rx="20" ry="4" fill="#000"/>
+    <g class="ball">
+      <g class="spin">
+        <circle cx="142" cy="126" r="20" fill="#fafafa"/>
+        <g clip-path="url(#ballClip)" fill="#18181b">
+          <path d="M142 119L148.66 123.84L146.12 131.66L137.88 131.66L135.34 123.84Z"/>
+          <g stroke="#18181b" stroke-width="1.4">
+            <line x1="142" y1="119" x2="142" y2="114"/>
+            <line x1="148.66" y1="123.84" x2="153.41" y2="122.29"/>
+            <line x1="146.12" y1="131.66" x2="149.06" y2="135.71"/>
+            <line x1="137.88" y1="131.66" x2="134.94" y2="135.71"/>
+            <line x1="135.34" y1="123.84" x2="130.59" y2="122.29"/>
+          </g>
+          <path id="patch" d="M142 114L135.34 109.16L137.88 101.34L146.12 101.34L148.66 109.16Z"/>
+          <use href="#patch" transform="rotate(72 142 126)"/>
+          <use href="#patch" transform="rotate(144 142 126)"/>
+          <use href="#patch" transform="rotate(216 142 126)"/>
+          <use href="#patch" transform="rotate(288 142 126)"/>
+        </g>
+        <circle cx="142" cy="126" r="20" fill="none" stroke="#18181b" stroke-width="1.5"/>
+      </g>
+    </g>
+    <text class="sans" x="142" y="180" font-size="16" font-weight="700" fill="#4ade80" text-anchor="middle">Football</text>
+    <text class="mono" x="142" y="196" font-size="11" fill="#71717a" text-anchor="middle">on the pitch</text>
+
+    <!-- valorant: crosshair -->
+    <circle class="hit" cx="367" cy="122" r="9" fill="none" stroke="#ff4655" stroke-width="2"/>
+    <g class="aim">
+      <g stroke="#ff4655" stroke-width="2.5" stroke-linecap="round">
+        <line x1="367" y1="98" x2="367" y2="112"/>
+        <line x1="367" y1="132" x2="367" y2="146"/>
+        <line x1="343" y1="122" x2="357" y2="122"/>
+        <line x1="377" y1="122" x2="391" y2="122"/>
+      </g>
+      <circle cx="367" cy="122" r="2.5" fill="#ff4655"/>
+      <circle cx="367" cy="122" r="19" fill="none" stroke="#ff4655" stroke-opacity=".35" stroke-width="1.5"/>
+    </g>
+    <text class="sans" x="367" y="180" font-size="16" font-weight="700" fill="#ff4655" text-anchor="middle">Valorant</text>
+    <text class="mono" x="367" y="196" font-size="11" fill="#71717a" text-anchor="middle">one more match</text>
+
+    <!-- singing: mic + waves -->
+    <g fill="none" stroke="#c084fc" stroke-width="2">
+      <circle class="wave" cx="592" cy="113" r="24"/>
+      <circle class="wave w2" cx="592" cy="113" r="24"/>
+      <circle class="wave w3" cx="592" cy="113" r="24"/>
+    </g>
+    <rect x="583" y="96" width="18" height="30" rx="9" fill="#e9d5ff"/>
+    <g stroke="#7e22ce" stroke-width="1.2"><line x1="584" y1="104" x2="600" y2="104"/><line x1="584" y1="110" x2="600" y2="110"/><line x1="584" y1="116" x2="600" y2="116"/></g>
+    <path d="M576 116 a16 16 0 0 0 32 0 M592 132 v10 M582 144 h20" fill="none" stroke="#e9d5ff" stroke-width="2.2" stroke-linecap="round"/>
+    <text class="sans" x="592" y="180" font-size="16" font-weight="700" fill="#c084fc" text-anchor="middle">Singing</text>
+    <text class="mono" x="592" y="196" font-size="11" fill="#71717a" text-anchor="middle">mic on</text>
+
+    <!-- guitar: strings + notes + eq -->
+    <g transform="rotate(-35 805 128)">
+      <rect x="826" y="124" width="50" height="8" rx="2" fill="#451a03"/>
+      <g stroke="#a16207" stroke-width="1"><line x1="838" y1="124" x2="838" y2="132"/><line x1="850" y1="124" x2="850" y2="132"/><line x1="862" y1="124" x2="862" y2="132"/></g>
+      <rect x="874" y="121" width="16" height="14" rx="3" fill="#78350f"/>
+      <ellipse cx="786" cy="128" rx="22" ry="20" fill="url(#wood)"/>
+      <ellipse cx="814" cy="128" rx="16" ry="15" fill="url(#wood)"/>
+      <circle cx="804" cy="128" r="6.5" fill="#1c1917"/>
+      <rect x="774" y="123" width="4" height="10" rx="1" fill="#1c1917"/>
+      <g stroke="#fde68a" stroke-width=".9">
+        <line class="string" x1="776" y1="125.5" x2="884" y2="125.5"/>
+        <line class="string st2" x1="776" y1="127.2" x2="884" y2="127.2"/>
+        <line class="string st3" x1="776" y1="128.8" x2="884" y2="128.8"/>
+        <line class="string st4" x1="776" y1="130.5" x2="884" y2="130.5"/>
+      </g>
+    </g>
+    <g class="sans" font-size="18" fill="#fde68a">
+      <text class="note" x="752" y="104">♪</text>
+      <text class="note nt2" x="770" y="96">♫</text>
+      <text class="note nt3" x="742" y="118">♪</text>
+    </g>
+    <text class="sans" x="817" y="180" font-size="16" font-weight="700" fill="#fbbf24" text-anchor="middle">Guitar</text>
+    <text class="mono" x="817" y="196" font-size="11" fill="#71717a" text-anchor="middle">strumming</text>
+  </g>
+  <rect x=".75" y=".75" width="958.5" height="228.5" rx="21.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>

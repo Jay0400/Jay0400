@@ -6,7 +6,7 @@
 
 I'm Jay, a Software Engineer (AI/LLM) in Hyderabad with **3 years of software engineering experience**, including **1.5+ years** shipping production Generative AI, multi-agent systems, forward-deployed ERP and data pipelines, and AI Security & Governance.
 
-I like the unglamorous half of AI: turning an LLM prototype into a system that is evaluated, secured, audited and still fast. Outside work I'm building **Regulars**, a restaurant app for India that trusts where people spend, not what they rate.
+I like the unglamorous half of AI: turning an LLM prototype into a system that is evaluated, secured, audited and still fast. Outside work I'm building **Regulars**, a restaurant app for India that trusts where people spend, not what they rate. Off the keyboard you'll find me playing football, in a Valorant lobby, singing, or with a guitar.
 
 &nbsp;
 
@@ -57,8 +57,14 @@ Star ratings are noisy. Regulars builds a **repeat-spend taste graph**: where pe
 
 &nbsp;
 
+## 🎮 &nbsp;Off the keyboard
+
+![Off the keyboard: football, Valorant, singing and guitar](./assets/hobbies.svg)
+
+&nbsp;
+
 ## 📊 &nbsp;Stats
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Jay0400&theme=dark&background=0a0d18&border=27272a&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=a1a1aa&dates=71717a&currStreakNum=f4f4f5&sideNums=f4f4f5&stroke=27272a)
 
-Open to AI Engineer roles · Bengaluru · Remote · [LinkedIn](https://www.linkedin.com/in/jay-karki-67259116b/)
+Based in Hyderabad, India · [LinkedIn](https://www.linkedin.com/in/jay-karki-67259116b/)

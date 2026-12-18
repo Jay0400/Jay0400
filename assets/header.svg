@@ -85,7 +85,7 @@
       <text class="sans role r4" x="80" y="192" font-size="22" font-weight="600" fill="#f4f4f5">Founder · building Regulars</text>
 
       <circle cx="62" cy="243" r="4" fill="#22d3ee"/>
-      <text class="sans" x="76" y="248" font-size="15" fill="#a1a1aa">Hyderabad, India  ·  open to Bengaluru &amp; Remote</text>
+      <text class="sans" x="76" y="248" font-size="15" fill="#a1a1aa">Hyderabad, India</text>
     </g>
   </g>
   <rect x=".75" y=".75" width="958.5" height="298.5" rx="21.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
