@@ -1,18 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title">
   <title id="title">Regulars: UPI screenshot, LLM parser, venue match, taste graph, your picks.</title>
   <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fdba74"/>
+      <stop offset="1" stop-color="#fca5a5"/>
+    </linearGradient>
     <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="50"/></filter>
-    <linearGradient id="edge" x1="0" x2="1" y1="0" y2="1">
-      <stop offset="0" stop-color="#fb923c" stop-opacity=".5"/>
-      <stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/>
-      <stop offset="1" stop-color="#f43f5e" stop-opacity=".45"/>
-    </linearGradient>
-    <linearGradient id="titleFill" x1="0" x2="1">
-      <stop offset="0" stop-color="#fed7aa"/>
-      <stop offset="1" stop-color="#fda4af"/>
-    </linearGradient>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="M0 0L10 5L0 10z" fill="#fb923c"/>
+      <path d="M0 0L10 5L0 10z" fill="#c2410c"/>
     </marker>
     <clipPath id="card"><rect width="960" height="250" rx="22"/></clipPath>
   </defs>
@@ -27,42 +22,42 @@
     .live { animation: blink 1.6s ease-in-out infinite; }
     @keyframes drift { from { transform: translate(0, 0); } to { transform: translate(90px, 20px); } }
     @keyframes flow { to { stroke-dashoffset: -22; } }
-    @keyframes lit { 0%, 30%, 100% { stroke: #3f3f46; } 8%, 20% { stroke: #fb923c; } }
+    @keyframes lit { 0%, 30%, 100% { stroke: #fed7aa; } 8%, 20% { stroke: #ea580c; } }
     @keyframes blink { 50% { opacity: .25; } }
   </style>
 
   <g clip-path="url(#card)">
-    <rect width="960" height="250" fill="#0f0b0d"/>
-    <circle class="glowA" cx="180" cy="40" r="140" fill="#ea580c" fill-opacity=".28" filter="url(#glow)"/>
-    <circle cx="860" cy="230" r="140" fill="#e11d48" fill-opacity=".22" filter="url(#glow)"/>
+    <rect width="960" height="250" fill="url(#bg)"/>
+    <circle class="glowA" cx="180" cy="40" r="140" fill="#fff7ed" fill-opacity=".55" filter="url(#glow)"/>
+    <circle cx="860" cy="230" r="140" fill="#fecdd3" fill-opacity=".6" filter="url(#glow)"/>
 
-    <text class="sans" x="40" y="58" font-size="34" font-weight="800" fill="url(#titleFill)">Regulars</text>
-    <rect x="200" y="34" width="118" height="28" rx="14" fill="#fb923c" fill-opacity=".14" stroke="#fb923c" stroke-opacity=".6"/>
-    <circle class="live" cx="216" cy="48" r="4" fill="#fb923c"/>
-    <text class="mono" x="228" y="53" font-size="12" font-weight="700" fill="#fdba74">PRIVATE PILOT</text>
-    <text class="sans" x="40" y="90" font-size="16" fill="#d4d4d8">Where people with your taste actually spend money, and keep going back.</text>
+    <text class="sans" x="40" y="58" font-size="34" font-weight="800" fill="#431407">Regulars</text>
+    <rect x="200" y="34" width="118" height="28" rx="14" fill="#ffffff" fill-opacity=".55" stroke="#c2410c" stroke-opacity=".7"/>
+    <circle class="live" cx="216" cy="48" r="4" fill="#ea580c"/>
+    <text class="mono" x="228" y="53" font-size="12" font-weight="700" fill="#9a3412">PRIVATE PILOT</text>
+    <text class="sans" x="40" y="90" font-size="16" fill="#7c2d12">Where people with your taste actually spend money, and keep going back.</text>
 
-    <g class="sans" font-size="15" font-weight="700" fill="#fafafa" text-anchor="middle">
-      <rect class="step" x="40" y="124" width="150" height="54" rx="12" fill="#18181b" stroke="#3f3f46" stroke-width="1.5"/>
+    <g class="sans" font-size="15" font-weight="700" fill="#431407" text-anchor="middle">
+      <rect class="step" x="40" y="124" width="150" height="54" rx="12" fill="#fff7ed" fill-opacity=".9" stroke="#fed7aa" stroke-width="2"/>
       <text x="115" y="156">UPI screenshot</text>
-      <rect class="step s2" x="225" y="124" width="150" height="54" rx="12" fill="#18181b" stroke="#3f3f46" stroke-width="1.5"/>
+      <rect class="step s2" x="225" y="124" width="150" height="54" rx="12" fill="#fff7ed" fill-opacity=".9" stroke="#fed7aa" stroke-width="2"/>
       <text x="300" y="156">LLM parser</text>
-      <rect class="step s3" x="410" y="124" width="150" height="54" rx="12" fill="#18181b" stroke="#3f3f46" stroke-width="1.5"/>
+      <rect class="step s3" x="410" y="124" width="150" height="54" rx="12" fill="#fff7ed" fill-opacity=".9" stroke="#fed7aa" stroke-width="2"/>
       <text x="485" y="156">Venue match</text>
-      <rect class="step s4" x="595" y="124" width="150" height="54" rx="12" fill="#18181b" stroke="#3f3f46" stroke-width="1.5"/>
+      <rect class="step s4" x="595" y="124" width="150" height="54" rx="12" fill="#fff7ed" fill-opacity=".9" stroke="#fed7aa" stroke-width="2"/>
       <text x="670" y="156">Taste graph</text>
-      <rect class="step s5" x="780" y="124" width="150" height="54" rx="12" fill="#18181b" stroke="#3f3f46" stroke-width="1.5"/>
+      <rect class="step s5" x="780" y="124" width="150" height="54" rx="12" fill="#fff7ed" fill-opacity=".9" stroke="#fed7aa" stroke-width="2"/>
       <text x="855" y="156">Your picks</text>
     </g>
 
-    <g stroke="#fb923c" stroke-width="2" fill="none">
+    <g stroke="#c2410c" stroke-width="2" fill="none">
       <line class="flow" x1="192" y1="151" x2="221" y2="151" marker-end="url(#arrow)"/>
       <line class="flow" x1="377" y1="151" x2="406" y2="151" marker-end="url(#arrow)"/>
       <line class="flow" x1="562" y1="151" x2="591" y2="151" marker-end="url(#arrow)"/>
       <line class="flow" x1="747" y1="151" x2="776" y2="151" marker-end="url(#arrow)"/>
     </g>
 
-    <g class="mono" font-size="11.5" fill="#a1a1aa" text-anchor="middle">
+    <g class="mono" font-size="11.5" fill="#7c2d12" text-anchor="middle">
       <text x="115" y="204">non-food lines dropped</text>
       <text x="115" y="220">on-device</text>
       <text x="300" y="204">{merchant, amount,</text>
@@ -75,5 +70,5 @@
       <text x="855" y="220">a stretch pick</text>
     </g>
   </g>
-  <rect x=".75" y=".75" width="958.5" height="248.5" rx="21.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x=".75" y=".75" width="958.5" height="248.5" rx="21.5" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5"/>
 </svg>
