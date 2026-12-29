@@ -1,6 +1,6 @@
 ![Jay Karki: AI Engineer building agentic AI, hybrid RAG and AI security. Building Regulars.](./assets/header.svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jay_Karki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-karki-67259116b/) &nbsp; [![Email](https://img.shields.io/badge/Email-jaykarki004%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaykarki004@gmail.com) &nbsp; [![GitHub followers](https://img.shields.io/github/followers/Jay0400?logo=github&style=for-the-badge&color=0E7490)](https://github.com/Jay0400) &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=Jay0400&style=for-the-badge&color=9333EA&label=PROFILE+VIEWS)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jaykarki.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://jaykarki.vercel.app) &nbsp; [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jay_Karki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-karki-67259116b/) &nbsp; [![Email](https://img.shields.io/badge/Email-jaykarki004%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaykarki004@gmail.com) &nbsp; [![GitHub followers](https://img.shields.io/github/followers/Jay0400?logo=github&style=for-the-badge&color=0E7490)](https://github.com/Jay0400) &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=Jay0400&style=for-the-badge&color=9333EA&label=PROFILE+VIEWS)
 
 # 👋 &nbsp;Hi there
 
@@ -70,4 +70,4 @@ Star ratings are noisy. Regulars builds a **repeat-spend taste graph**: where pe
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Jay0400&theme=dark&background=0a0d18&border=27272a&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=a1a1aa&dates=71717a&currStreakNum=f4f4f5&sideNums=f4f4f5&stroke=27272a)
 
-From Nainital · based in Hyderabad, India · [LinkedIn](https://www.linkedin.com/in/jay-karki-67259116b/)
+From Nainital · based in Hyderabad, India · [Portfolio](https://jaykarki.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jay-karki-67259116b/)
